@@ -4,6 +4,7 @@ Everytime we want to update the db with any new property of our models:
 1. `python manage.py makemigrations` --> creates a migration file. The most relevant data in it is the depedencies variable. Modify as desired and watch out during refactoring of migrations name
 2. `python manage.py sqlmigrate <appname> <migration_file_name>` --> Inspect the resulted sql queries for the db we'd are updating against
 Define fields for the table row.
+
 Models represented y default with the output of `__str__()`. Overwrite it to achive a more readable table.
 
 ## Model Fileds
