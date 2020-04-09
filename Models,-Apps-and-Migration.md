@@ -25,3 +25,15 @@ Please select a fix:
 App oriented programming ease reusability of models.
 Create one from the main python folder (where manage.py is at)
 ` python manage.py startapp <name>`
+
+Add to the main settings.py file:
+INSTALLED_APPS = [
+    'django.contrib.admin',
+    'django.contrib.auth',
+    'django.contrib.contenttypes',
+    'django.contrib.sessions',
+    'django.contrib.messages',
+    'django.contrib.staticfiles',
+    'gameplay'
+]
+Run makemigrations + migrate
