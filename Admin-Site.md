@@ -4,3 +4,11 @@ Create super user
 Very customizable
 
 Work with data directly on the python side
+Query, delete, and modify data
+
+# Register models
+admin.py from the app where the models are
+`from . import models`
+
+`admin.site.register(models.Game)`
+`admin.site.register(models.Move)`
