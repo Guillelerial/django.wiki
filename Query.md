@@ -1,7 +1,12 @@
 # Summary
 Queries are lazy. This means that no actual sql code will be executed until it's actually used. 
 Futher more, in case of having extra information from other tables within one model object, it will not be fetch unless trully used
-
+``` 
+# go check the model API
+model.objects.get(pk=1) # This will throw an exception if it cannot retrieve exaclty one object
+model.objects.all()  
+model.objects.<filter>/<exclude>(<column>=<condition>) # Finds objects with <condition> on the column <name> and return all/the rest
+```
 
 # Some useful queries
 
