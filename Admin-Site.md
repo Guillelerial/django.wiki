@@ -15,6 +15,11 @@ python manage.py createsuperuse and follow instructions
 admin.py from the app where the models are
 ```
 from . import models
-admin.site.register(models.Game)
+# admin.site.register(models.Game)
 admin.site.register(models.Move)
+
+# Register with not just default behaviour:
+@admin.register(models.Game)
+class GameAdmin(admin.ModelAdmin):
+    list_display = ('id', 'first_player', 'second_player', 'status')
 ```
