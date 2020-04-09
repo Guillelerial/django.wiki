@@ -27,7 +27,8 @@ Create one from the main python folder (where manage.py is at)
 ` python manage.py startapp <name>`
 
 Add to the main settings.py file:
-INSTALLED_APPS = [
+
+`INSTALLED_APPS = [
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',
@@ -35,5 +36,6 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     'gameplay'
-]
+]`
+
 Run makemigrations + migrate
