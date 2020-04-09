@@ -3,10 +3,12 @@ Models let us allow us to persist data on db through OOP.
 Everytime we want to update the db with any new property of our models:
 1. `python manage.py makemigrations` --> creates a migration file. The most relevant data in it is the depedencies variable. Modify as desired and watch out during refactoring of migrations name
 2. `python manage.py sqlmigrate <appname> <migration_file_name>` --> Inspect the resulted sql queries for the db we'd are updating against
-*     Define fields for the table row.
-*     They are all not null by default unless specified (null = False). For that we should give an initial value
-*     Type needs to be synced with the backend DB 
-*     Fields are class properties (not inside the __init__()
+Define fields for the table row.
+
+## Model Fileds
+1. They are all not null by default unless specified (null = False). For that we should give an initial value
+2. Type needs to be synced with the backend DB 
+3. Fields are class properties (not inside the __init__()
 
 # Migrations 
 Migration scripts allow us to change the Model tables with new attributes.
