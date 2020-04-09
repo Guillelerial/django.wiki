@@ -23,6 +23,7 @@ Please select a fix:
  1) Provide a one-off default now (will be set on all existing rows with a null value for this column)
  2) Quit, and let me add a default in models.py
 
+More advance migrations scripts are to be coded to allow backwards compatibility and things like that
 
 # Apps
 App oriented programming ease reusability of models.
