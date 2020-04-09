@@ -16,7 +16,7 @@ main app url.py:
 ``` 
 from django.conf.urls import url, include
 urlpatterns = [
-    url(r'^player/', include('player/urls')),
+    url(r'player/', include('player.urls')),
     # The above entry chops anything before 'player/' and then looks up the url on the player app
 ]
 
