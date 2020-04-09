@@ -8,7 +8,10 @@ Define fields for the table row.
 ## Model Fileds
 1. They are all not null by default unless specified (null = False). For that we should give an initial value
 2. Type needs to be synced with the backend DB 
-3. Fields are class properties (not inside the __init__()
+3. Fields are class properties (not inside the `__init__()`)
+4. Setting blank=True allow us to have empty values in forms. Notice that this implays that are nor db-related
+5. Common arguments pass for field: column_name='something'
+6. Specific arguments for some fields: auto_now = True
 
 # Migrations 
 Migration scripts allow us to change the Model tables with new attributes.
@@ -19,8 +22,6 @@ You are trying to add a non-nullable field 'status' to game without a default; w
 Please select a fix:
  1) Provide a one-off default now (will be set on all existing rows with a null value for this column)
  2) Quit, and let me add a default in models.py
-
-
 
 
 # Apps
