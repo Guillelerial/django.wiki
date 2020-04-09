@@ -18,4 +18,4 @@ Template --> Generate HTML; Purely for presentation and interaction with user. P
 
 1. Django 2.0 (@2017) only supports Python 3.6+
 2. Easy initial set up: django-admin startproject <name-of-project>
-3. Start the server: python manage.py runserver
+3. Start the server: python manage.py runserver. Check state on http://localhost:8000/
