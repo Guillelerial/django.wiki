@@ -21,3 +21,17 @@ urlpatterns = [
 ]
 
 ```
+
+
+# Django language
+Django will look up this variable in the context dictionary passed as argument to the render method.
+Django also sends the logged user by default.
+```
+{{user}}
+{{ ngames }} 
+
+{% for g in games%}
+   <li>Game {{g.id}}; some more fixed text </li>
+{% endfor %}
+
+```
