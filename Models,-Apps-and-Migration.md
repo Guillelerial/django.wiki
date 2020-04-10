@@ -17,7 +17,8 @@ Models represented y default with the output of `__str__()`. Overwrite it to ach
 
 # GamesQuerySet
 Have a QuerySet class allow us to define the 'API' for this app and to keep the views.py files as limited as possible to just the calls to render.
-´´´
+
+```
 from django.db import models
 from django.db.models import Q
 
@@ -32,9 +33,15 @@ class GamesQuerySet(models.QuerySet):
         return self.filter(
             Q(status='F') | Q(status='S')
         )
-´´´
+```
 
 Options for a complex query are:
+The next step would be to add this query manager to the model class we would like to perform such operations on.
+
+```
+class Game(models.Model):
+    objects = GamesQuerySet.as_manager()
+```
 # Migrations 
 Migration scripts allow us to change the Model tables with new attributes.
 
@@ -54,7 +61,8 @@ Create one from the main python folder (where manage.py is at)
 
 Add to the main settings.py file:
 
-`INSTALLED_APPS = [
+```
+INSTALLED_APPS = [
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',
@@ -62,6 +70,7 @@ Add to the main settings.py file:
     'django.contrib.messages',
     'django.contrib.staticfiles',
     'gameplay'
-]`
+]
+```
 
 Run makemigrations + migrate
