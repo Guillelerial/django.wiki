@@ -15,6 +15,26 @@ Models represented y default with the output of `__str__()`. Overwrite it to ach
 5. Common arguments pass for field: column_name='something'
 6. Specific arguments for some fields: auto_now = True
 
+# GamesQuerySet
+Have a QuerySet class allow us to define the 'API' for this app and to keep the views.py files as limited as possible to just the calls to render.
+´´´
+from django.db import models
+from django.db.models import Q
+
+
+class GamesQuerySet(models.QuerySet):
+    def games_for_user(self, user):
+        return self.filter(
+            Q(first_player=user) | Q(second_player=user)
+        )
+
+    def active(self):
+        return self.filter(
+            Q(status='F') | Q(status='S')
+        )
+´´´
+
+Options for a complex query are:
 # Migrations 
 Migration scripts allow us to change the Model tables with new attributes.
 
