@@ -3,6 +3,7 @@ coverage run manage.py test
 coverage report
 ```
 Remeber to exclude environment and non-relevant files on a .coveragerc file
+```
 [run]
 branch = True
 omit = *.virtualenvs/*
@@ -12,3 +13,4 @@ omit = *.virtualenvs/*
        */manage.py
        */admin.py
        */apps.py
+```
